@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
     <title>MatheoPaganardi.fr - Page d'aide</title>
 </head>
 <body>
@@ -14,33 +15,34 @@
             <h2 class="blue">/</h2>
             <h2 class="light">Étudiant</h2>
         </div>
+        <div class="site-controls"><button id="languageBtn" type="button" aria-label="Change language">EN</button><button id="themeBtn" type="button" aria-label="Change theme"><i class="fa-solid fa-sun"></i></button></div>
     </header>
     <main>
         <div class="returnContainer">
-            <a href="./index.html" aria-label="Retour a la page d'accueil">Retour</a>
+            <a href="./index.html" data-i18n="contact_back" data-fr="Retour" aria-label="Retour a la page d'accueil">Retour</a>
         </div>
         <section class="contacte" id="contacte">
             <form action="https://api.web3forms.com/submit" method="POST" class="formContacte">
                 <div class="info_form">
                     <input type="hidden" name="access_key" value="f1063be8-7308-4140-bc79-b4a9bd8b463d">
-                    <label for="email">E-mail* :</label>
+                    <label for="email" data-i18n="contact_email" data-fr="E-mail* :">E-mail* :</label>
                     <input type="email" name="email" id="email" required>
-                    <label for="lname">Nom Prenom* :</label>
+                    <label for="lname" data-i18n="contact_name" data-fr="Nom Prenom* :">Nom Prenom* :</label>
                     <input type="text" name="name" id="lname" required>
-                    <label for="tel">N. Telephone :</label>
+                    <label for="tel" data-i18n="contact_phone" data-fr="N. Telephone :">N. Telephone :</label>
                     <input type="tel" name="tel" id="tel">
-                    <label for="message">Votre message :</label>
+                    <label for="message" data-i18n="contact_message" data-fr="Votre message :">Votre message :</label>
                     <input type="text" name="message" id="message">
                     <div class="recontacter">
                         <span></span>
                         <input type="checkbox" name="accepte" id="accepte" required>
-                        <label for="accepte">En cochant cette case, vous acceptez de recevoir une réponse.</label>
+                        <label for="accepte" data-i18n="contact_consent" data-fr="En cochant cette case, vous acceptez de recevoir une réponse.">En cochant cette case, vous acceptez de recevoir une réponse.</label>
                     </div>
                     <input type="hidden" name="redirect" value="https://web3forms.com/success">
                 </div>
-                <input type="submit" value="Submit">
+                <input type="submit" value="Submit" data-i18n-value="contact_submit" data-fr="Submit">
             </form>
         </section>
     </main>
-</body>
+<script src="./site-controls.js"></script></body>
 </html>

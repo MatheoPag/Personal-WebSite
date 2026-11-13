@@ -1,7 +1,5 @@
 
-a{
-  color: #000;
-}
+a{ color: var(--text); }
 .light {
   font-weight: 400;
 }
@@ -47,7 +45,7 @@ h2 {
     height: 40px;
     border: none;
     border-bottom: solid #575757 1px ;
-    color: #000;
+    color: var(--text);
     font-size: 1.2em;
     line-height: 1;
   }
@@ -126,4 +124,50 @@ h2 {
   .formContacte {
     width: 95%;
   }
+}
+
+/* Ajustements de rythme et de proportions — structure conservée */
+.contacte {
+  padding: clamp(4rem, 9vh, 6rem) 1.25rem;
+}
+
+.formContacte {
+  width: min(100%, 32rem);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  border-radius: 1rem;
+  background: var(--dark-surface);
+  box-shadow: 0 14px 30px var(--shadow);
+}
+
+.formContacte label {
+  margin-bottom: .45rem;
+  font-size: .9rem;
+  font-weight: 500;
+}
+
+.formContacte input {
+  height: 2.8rem;
+  margin-bottom: 1.25rem;
+  padding: .25rem .1rem;
+  font-size: 1rem;
+  transition: border-color .2s ease;
+}
+
+.formContacte input:focus { border-bottom: 2px solid #4361ee; }
+.formContacte input[type="submit"] {
+  margin-top: 1rem;
+  width: min(100%, 13rem);
+  height: 2.65rem;
+  font-size: .95rem;
+}
+
+.light_theme .formContacte input { background: transparent; }
+.light_theme .formContacte input[type="submit"]:hover { color: var(--text); }
+.recontacter { margin-top: .25rem; }
+.recontacter input[type="checkbox"] { width: 1.15rem; height: 1.15rem; margin-top: .15rem; flex: 0 0 auto; }
+.recontacter label { margin-left: .7rem; line-height: 1.45; }
+
+@media screen and (max-width: 580px) {
+  .contacte { padding-inline: .75rem; }
+  .formContacte { width: 100%; padding: 1.5rem 1.25rem; }
 }

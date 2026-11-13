@@ -25,12 +25,13 @@
             <img id="logo" src="./images/Logo/Logo_white_transparent_M.png" alt="">
             <img id="logo_text" src="./images/Logo/text/Logo_white_x1.png" alt="">                
         </div>
+        <div class="site-controls"><button id="languageBtn" type="button" aria-label="Change language">EN</button><button id="themeBtn" type="button" aria-label="Change theme"><i class="fa-solid fa-sun"></i></button></div>
     </header>
     <main>
-        <h1 class="hello">Bonjour,</h1>
-        <h2>Bienvenue sur le site de <span class="underline">Mathéo Paganardi</span></h2>
+        <h1 class="hello" data-i18n="home_hello" data-fr="Bonjour,">Bonjour,</h1>
+        <h2 data-i18n="home_welcome" data-fr="Bienvenue sur le site de Mathéo Paganardi">Bienvenue sur le site de Mathéo Paganardi</h2>
         <div class="links">
-            <h2 class="titleLink">Où voulez-vous aller ?</h2>
+            <h2 class="titleLink" data-i18n="home_where" data-fr="Où voulez-vous aller ?">Où voulez-vous aller ?</h2>
             <div class="linksGrid">
                 <div class="linkContainer">
                     <div class="imgContainer">
@@ -38,10 +39,10 @@
                     </div>
                     <div class="linkInfo">
                         <h2 class="underline">Portfolio</h2>
-                        <h3>Apprenez-en un peu plus sur moi</h3>
+                        <h3 data-i18n="home_about" data-fr="Apprenez-en un peu plus sur moi">Apprenez-en un peu plus sur moi</h3>
                     </div>
                     <div class="link">
-                        <a href="https://matheo.paganardi.fr/portfolio" target="_blank" aria-label="aller au site : Portfolio de Matheo Paganardi ">Aller au site</a>
+                        <a href="https://matheo.paganardi.fr/portfolio" target="_blank" data-i18n="home_go" data-fr="Aller au site" aria-label="aller au site : Portfolio de Matheo Paganardi ">Aller au site</a>
                         <button aria-label="copy link" onclick="copyLink('https://matheo.paganardi.fr/portfolio')"><img src="./images/link_white.png" alt=""></button>
                     </div>
                 </div>
@@ -51,10 +52,10 @@
                     </div>
                     <div class="linkInfo">
                         <h2 class="underline">Ma page GitHub</h2>
-                        <h3>Explorez mes projets</h3>
+                        <h3 data-i18n="home_explore" data-fr="Explorez mes projets">Explorez mes projets</h3>
                     </div>
                     <div class="link">
-                        <a href="https://github.com/MatheoPag" target="_blank" aria-label="aller au site : Page GitHub de Matheo Paganardi">Aller au site</a>
+                        <a href="https://github.com/MatheoPag" target="_blank" data-i18n="home_go" data-fr="Aller au site" aria-label="aller au site : Page GitHub de Matheo Paganardi">Aller au site</a>
                         <button aria-label="copy link" onclick="copyLink('https://github.com/MatheoPag')"><img src="./images/link_white.png" alt=""></button>
                     </div>
                 </div>
@@ -62,6 +63,6 @@
         </div>
     </main>
     <footer></footer>
-    <script src="./script.js"></script>
+    <script src="./site-controls.js"></script><script src="./script.js"></script>
 </body>
 </html>
