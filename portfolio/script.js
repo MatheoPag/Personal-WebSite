@@ -1,6 +1,7 @@
 const panel = document.getElementById("panel")
 const open_btn = document.getElementById("menu_btn")
 const footer = document.querySelector("footer");
+const themeSelector = document.querySelector(".theme_selector");
 
 
 if (!localStorage.getItem("theme"))  {
@@ -29,6 +30,26 @@ document.addEventListener("click", (e) => {
   }
 });
 
+function limitThemeSelector() {
+  const footerTop = footer.getBoundingClientRect().top + window.scrollY;
+  const selectorHeight = themeSelector.offsetHeight;
+  const fixedTop = window.scrollY + window.innerHeight - 20 - selectorHeight;
+  const stopTop = footerTop - selectorHeight - 24;
+
+  if (fixedTop >= stopTop) {
+    themeSelector.style.position = "absolute";
+    themeSelector.style.top = `${stopTop}px`;
+    themeSelector.style.bottom = "auto";
+  } else {
+    themeSelector.style.position = "fixed";
+    themeSelector.style.top = "auto";
+    themeSelector.style.bottom = "20px";
+  }
+}
+
+window.addEventListener("scroll", limitThemeSelector, { passive: true });
+window.addEventListener("resize", limitThemeSelector);
+
 function load_theme(theme) {
   const btn = document.getElementById("themeBtn")
   const footer_logo = document.getElementById("footer_logo")
@@ -56,4 +77,7 @@ function load_theme(theme) {
 fetch("/footer.html")
 .then(response => response.text())
 .then(data => { footer.innerHTML = data; })
-.then(() => load_theme(localStorage.getItem("theme")))
+.then(() => {
+  load_theme(localStorage.getItem("theme"));
+  limitThemeSelector();
+});

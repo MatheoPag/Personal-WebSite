@@ -1333,6 +1333,7 @@ header {
 .profilePicture img {
   aspect-ratio: 1 / 1;
   object-fit: cover;
+  object-position: center 38%;
   border-radius: 100%;
 }
 .infoRight { padding: clamp(2rem, 3.5vw, 3rem); }

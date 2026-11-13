@@ -50,10 +50,10 @@
         'Artificial intelligence is the field that interests me most, and where I want to build deep expertise.',
         'I work with both Windows and Linux — with a preference for Debian 12.'
       ]);
-      set('.expTitle', ['Internship — The Hydrogene Journey 2.0', 'Self-taught', 'Webmaster', 'Sales assistant', 'Observation internship', 'Observation internship', 'Carpenter and welder']);
+      set('.expTitle', ['Self-taught', 'The Hydrogene Journey 2.0', 'Webmaster', 'Sales assistant', 'Observation internship', 'Observation internship', 'Carpenter and welder']);
       set('.expBlock p', [
-        'Team management, electronics, and web and mobile development.',
         'I learned through online documentation, observing more experienced people and applying their approaches to my own projects.',
+        'Team management, electronics, and web and mobile development.',
         'Full e-commerce website maintenance: content, prices and photos updates, plus front-end and back-end optimisation.',
         'Customer welcome and advice, computer equipment sales and technical support.',
         'Following the full website-creation process, from mock-up design to front-end and back-end development.',
