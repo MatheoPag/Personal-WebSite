@@ -355,9 +355,37 @@ main {
         min-height: 0;
     }
     header {
-        padding: 0 .8rem;
-        display: flex;
-        justify-content: center;
+        height: 4.5rem;
+        padding: 0 1rem;
+        justify-content: space-between;
+    }
+
+    .logo_container {
+        flex: 0 0 auto;
+    }
+
+    #logo {
+        height: 2.15rem;
+    }
+
+    .site-controls {
+        gap: .35rem;
+        flex: 0 0 auto;
+    }
+
+    .site-controls button {
+        height: 2rem;
+    }
+
+    #languageBtn {
+        min-width: 2.45rem;
+        padding: 0 .45rem;
+        font-size: .65rem;
+    }
+
+    #themeBtn {
+        width: 2rem;
+        font-size: .78rem;
     }
 
     #logo_text {

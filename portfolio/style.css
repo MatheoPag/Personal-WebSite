@@ -237,15 +237,45 @@ header {
   height: 100%;
   /* z-index: -1; */
   background-color: var(--surface);
+  z-index: 0;
 }
 
 .infoBox {
   display: flex;
+  position: relative;
+  z-index: 1;
   width: 50%;
   height: fit-content;
   transform: translateX(-20%);
   /* background: var(--primary); */
   border-radius: 10px;
+}
+
+/* À cette largeur, le menu bureau devient trop serré : on passe au panneau mobile. */
+@media screen and (min-width: 821px) and (max-width: 900px) {
+  .liens {
+    background-color: var(--surface);
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 70vw;
+    height: 100vh;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    padding: 50px 7%;
+    border-radius: 0 25px 25px 0;
+    box-shadow: 0 20px 30px var(--shadow);
+    transform: translateX(-100%);
+    transition: transform .3s ease;
+  }
+
+  .liens.active { transform: translateX(0); }
+  .liens a { font-size: 1.25rem; margin: 0 0 1.25rem; font-weight: 600; }
+  .toogleBtn { display: block; border: none; background: none; width: 44px; cursor: pointer; }
+  .toogleBtn img { width: 100%; }
 }
 
 .infoLeft {
